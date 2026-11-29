@@ -18,7 +18,7 @@ En esta unidad se estudian los arreglos en C++, una estructura de datos que perm
 Comprender cómo funcionan los arreglos en C++ y desarrollar programas que permitan almacenar, recorrer, consultar y modificar conjuntos de datos, aplicando ciclos, índices y operaciones sobre sus elementos para resolver problemas de programación.
 
 ## Apuntes
-**Arrays** → [Ver apunte](/notes/arrays.md) <br>
+**Arrays** → [Ver apunte](/notes/5.%20arrays.md) <br>
 
 ## Ejercicios
 
