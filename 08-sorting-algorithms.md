@@ -21,11 +21,11 @@ En esta unidad se estudian los algoritmos de ordenamiento en C++, utilizados par
 Comprender e implementar diferentes algoritmos de ordenamiento en C++, aprender cómo reorganizan los elementos de un arreglo y comparar sus estrategias de funcionamiento, aplicando ciclos, comparaciones, intercambios, funciones y recursividad para obtener resultados ordenados.
 
 ## Apuntes
-- **Método Burbuja (Bubble Sort)**  → [Ver apunte](/notes/bubble-sort.md) 
-- **Ordenamiento por Selección**    → [Ver apunte](/notes/selection-sort.md) 
-- **Ordenamiento por Inserción**    → [Ver apunte](/notes/insertion-sort.md) 
-- **Ordenación Shell**              → [Ver apunte](/notes/shell-sort.md) 
-- **Ordenación Rápida (QuickSort)** → [Ver apunte](/notes/quicksort.md)
+- **Método Burbuja (Bubble Sort)**  → [Ver apunte](/notes/8.%20bubble-sort.md) 
+- **Ordenamiento por Selección**    → [Ver apunte](/notes/8.%20selection-sort.md) 
+- **Ordenamiento por Inserción**    → [Ver apunte](/notes/8.%20insertion-sort.md) 
+- **Ordenación Shell**              → [Ver apunte](/notes/8.%20shell-sort.md) 
+- **Ordenación Rápida (QuickSort)** → [Ver apunte](/notes/8.%20quicksort.md)
 
 ## Ejercicios
 
