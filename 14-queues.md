@@ -21,7 +21,7 @@ En esta unidad se estudian las colas en C++, una estructura de datos lineal que 
 Comprender e implementar colas en C++ mediante estructuras, punteros y memoria dinámica, desarrollando operaciones para insertar, consultar y extraer elementos, y aplicando el principio FIFO para procesar datos y registros en el orden correcto.
 
 ## Apuntes
-**Colas** → [Ver apunte](/notes/queues.md) <br>
+**Colas** → [Ver apunte](/notes/14.%20queues.md) <br>
 
 ## Ejercicios
 
