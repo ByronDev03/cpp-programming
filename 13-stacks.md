@@ -21,7 +21,7 @@ En esta unidad se estudian las pilas en C++, una estructura de datos lineal que 
 Comprender e implementar pilas en C++ mediante estructuras, punteros y memoria dinámica, desarrollando operaciones para insertar y extraer elementos y aplicando el principio LIFO para administrar datos de manera ordenada.
 
 ## Apuntes
-**Pilas** → [Ver apunte](/notes/stacks.md) <br>
+**Pilas** → [Ver apunte](/notes/13.%20stacks.md) <br>
 
 ## Ejercicios
 
