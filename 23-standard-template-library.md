@@ -26,11 +26,11 @@ En esta unidad se estudia la Biblioteca Estándar de Plantillas (STL) de C++, un
 - Implementar vectores listas, colas, set (conjuntos), multiset (Multiconjuntos), map (Mapas), multimap (Multimapas).
 
 ## Apuntes
-- **Biblioteca Estándar de Plantillas (STL)** → [Ver apunte](/notes/standard-template-library-stl.md) 
-- **Contenedores (Containers)** → [Ver apunte](/notes/stl-containers.md)
-- **Iteradores** → [Ver apunte](/notes/stl-iterators.md)
-- **Algoritmos** → [Ver apunte](/notes/stl-algorithms.md)
-- **Contenedores Asociativos** → [Ver apunte](/notes/stl-associative-containers.md)
+- **Biblioteca Estándar de Plantillas (STL)** → [Ver apunte](/notes/23.%20standard-template-library-stl.md) 
+- **Contenedores (Containers)** → [Ver apunte](/notes/23.%20stl-containers.md)
+- **Iteradores** → [Ver apunte](/notes/23.%20stl-iterators.md)
+- **Algoritmos** → [Ver apunte](/notes/23.%20stl-algorithms.md)
+- **Contenedores Asociativos** → [Ver apunte](/notes/23.%20stl-associative-containers.md)
 
 ## Ejercicios
 
