@@ -20,7 +20,7 @@
 - **Análisis de Rendimiento** → [Ver apunte](/notes/21.%20performance-analysis.md) 
 - **Eficiencia y Exactitud** → [Ver apunte](/notes/21.%20efficiency-and-correctness.md)
 - **Eficiencia de Bucles** → [Ver apunte](/notes/21.%20loop-efficiency.md)
-- **Notación O-Grande** → [Ver apunte](/notes/21.%20loop-efficiency.md)
+- **Notación O-Grande** → [Ver apunte](/notes/21.%20big-o-notation.md)
 - **Propiedades de la notación O** → [Ver apunte](/notes/21.%20properties-of-big-o-notation.md)
 - **Complejidad de las sentencias básicas de C++** → [Ver apunte](/notes/21.%20basic-cpp-statements-complexity.md)
 
