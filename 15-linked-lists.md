@@ -21,7 +21,7 @@ En esta unidad se estudian las listas enlazadas en C++, una estructura de datos 
 Comprender cómo funcionan las listas enlazadas en C++ y desarrollar operaciones para crear, recorrer, buscar, insertar y eliminar nodos mediante punteros y memoria dinámica, aplicando estas operaciones al procesamiento y análisis de conjuntos de datos.
 
 ## Apuntes
-**Listas Enlazadas** → [Ver apunte](/notes/linked-lists.md) <br>
+**Listas Enlazadas** → [Ver apunte](/notes/15.%20linked-lists.md) <br>
 
 ## Ejercicios
 
