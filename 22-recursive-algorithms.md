@@ -24,16 +24,16 @@ En esta unidad se estudian los algoritmos recursivos en C++, una técnica de pro
 - Conocer la técnica algoritmica de resolución de problemas vuelta atrás: *backtracking*.
 
 ## Apuntes
-- **La Naturaleza de la Recursividad** → [Ver apunte](/notes/recursion-fundamentals.md) 
-- **Recursividad Indirecta** → [Ver apunte](/notes/indirect-recursion.md) 
-- **Recursión vs Iteración** → [Ver apunte](/notes/recursion-vs-iteration.md) 
-- **Algoritmos Divide y Vencerás** → [Ver apunte](/notes/divide-and-conquer.md) 
-- **Torres de Hanoi Recursiva** → [Ver apunte](/notes/recursive-tower-of-hanoi.md) 
-- **Búsqueda Binaria Recursiva** → [Ver apunte](/notes/recursive-binary-search.md) 
-- **Ordenación por Mezclas (MergeSort)** → [Ver apunte](/notes/merge-sort.md) 
-- **Algoritmos de Vuelta Atrás (Backtracking)** → [Ver apunte](/notes/backtracking.md) 
-- **Problema del Salto del Caballo** → [Ver apunte](/notes/knight-tour-problem.md) 
-- **Problema de las N-Reinas** → [Ver apunte](/notes/n-queens-problem.md) 
+- **La Naturaleza de la Recursividad** → [Ver apunte](/notes/22.%20recursion-fundamentals.md) 
+- **Recursividad Indirecta** → [Ver apunte](/notes/22.%20indirect-recursion.md) 
+- **Recursión vs Iteración** → [Ver apunte](/notes/22.%20recursion-vs-iteration.md) 
+- **Algoritmos Divide y Vencerás** → [Ver apunte](/notes/22.%20divide-and-conquer.md) 
+- **Torres de Hanoi Recursiva** → [Ver apunte](/notes/22.%20recursive-tower-of-hanoi.md) 
+- **Búsqueda Binaria Recursiva** → [Ver apunte](/notes/22.%20recursive-binary-search.md) 
+- **Ordenación por Mezclas (MergeSort)** → [Ver apunte](/notes/22.%20merge-sort.md) 
+- **Algoritmos de Vuelta Atrás (Backtracking)** → [Ver apunte](/notes/22.%20backtracking.md) 
+- **Problema del Salto del Caballo** → [Ver apunte](/notes/22.%20knight-tour-problem.md) 
+- **Problema de las N-Reinas** → [Ver apunte](/notes/22.%20n-queens-problem.md) 
 
 ## Ejercicios
 
