@@ -1,11 +1,20 @@
 <h1 align="center">21. Análisis y Eficiencia de Algoritmos</h1>
 
+<p align="justify">En esta unidad se estudia el análisis y la eficiencia de los algoritmos en C++, abordando los conceptos fundamentales de algoritmos, programas, tipos de datos y estructuras de datos. Se aprenderá a evaluar el comportamiento de un algoritmo, considerando su rendimiento, eficiencia y exactitud, con el propósito de comprender cómo influye la cantidad de operaciones realizadas en su tiempo de ejecución. A través de los ejercicios, se analizará la complejidad de diferentes funciones y estructuras de control, identificando el costo de las instrucciones básicas, los ciclos y los ciclos anidados. También se trabajará con la notación O-Grande (Big O), sus propiedades matemáticas y su aplicación para determinar la complejidad constante, lineal, logarítmica y cuadrática de distintos algoritmos.</p>
 
-
-
-
-
-
+## Conceptos principales
+- **Algoritmos y programas:** comprensión de sus conceptos fundamentales y su relación con la resolución de problemas mediante instrucciones.
+- **Análisis de algoritmos:** estudio del comportamiento y los recursos que requiere un algoritmo para ejecutarse.
+- **Rendimiento de algoritmos:** evaluación del comportamiento de un programa en función de las operaciones que realiza.
+- **Eficiencia y exactitud:** análisis de la eficiencia y la corrección de los algoritmos para obtener resultados adecuados.
+- **Eficiencia de ciclos:** análisis del número de iteraciones de estructuras repetitivas como `for` y `while`.
+- **Notación O-Grande (Big O):** representación matemática del crecimiento de la complejidad de un algoritmo en función del tamaño de la entrada.
+- **Propiedades de la notación O:** aplicación de las propiedades matemáticas para simplificar y determinar la complejidad de las funciones.
+- **Complejidad de las instrucciones básicas de C++:** identificación del costo computacional de asignaciones, comparaciones, operaciones aritméticas y estructuras condicionales.
+- **Complejidad constante O(1):** análisis de algoritmos que realizan una cantidad fija de operaciones.
+- **Complejidad lineal O(n):** análisis de algoritmos cuyo número de operaciones crece proporcionalmente al tamaño de la entrada.
+- **Complejidad logarítmica O(log n):** análisis de algoritmos en los que el tamaño del problema se reduce o los índices avanzan mediante factores multiplicativos.
+- **Complejidad cuadrática O(n²):** análisis de algoritmos que utilizan ciclos anidados y cuyo número de operaciones crece aproximadamente con el cuadrado del tamaño de la entrada.
 
 ## Objetivos 
 - Revisar los conceptos básicos de tipos de datos.
