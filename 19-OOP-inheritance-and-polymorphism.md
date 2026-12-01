@@ -12,7 +12,8 @@
 ## Apuntes
 - **Clases Derivadas** → [Ver apunte](/notes/19.%20derived-classes.md) 
 - **Tipos de Herencia** → [Ver apunte](/notes/19.%20inheritance-types.md) 
+- **Herencia Múltiple** → [Ver apunte](/notes/19.%20multiple-inheritance.md)
+- **Clases Abstractas** → [Ver apunte](/notes/19.%20abstract-classes.md)  
 - **Polimorfismo** → [Ver apunte](/notes/19.%20polymorphism-cpp.md) 
-- **Herencia Múltiple** → [Ver apunte](/notes/19.%20multiple-inheritance.md) 
 
 ## Ejercicios
