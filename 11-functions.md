@@ -21,6 +21,7 @@ Comprender cómo diseñar, declarar, definir y utilizar funciones en C++, aplica
 
 ## Apuntes
 **Funciones** → [Ver apunte](/notes/11.%20functions.md) <br>
+**Recursividad** → [Ver apunte](/notes/11.%20recursive-factorial.md)
 
 ## Ejercicios
 
