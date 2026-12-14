@@ -1,5 +1,5 @@
 <h1 align="center" style="font-size: 50px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="50" alt="C++"/> C++ Programming
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="50" alt="C++"/> Aprende Programación en C++
 </h1>
 
 <p align="center">
