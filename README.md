@@ -67,7 +67,7 @@ cpp-programming/
 ├── 04-loops.md
 ├── 05-arrays.md
 ├── 06-matrices-and-multidimensional-arrays.md
-├── 07-strings.m
+├── 07-strings.md
 ├── 08-sorting-algorithms.md
 ├── 09-searching-algorithms.md
 ├── 10-structures.md
