@@ -1,8 +1,16 @@
 <h1 align="center">20. Genericidad Plantillas (template)</h1>
 
+<p align="justify">En esta unidad se estudia el concepto de genericidad en C++, mediante el uso de plantillas (templates) que permiten definir funciones y clases capaces de trabajar con distintos tipos de datos. Se aprenderá a crear plantillas de funciones y clases, especificando el tipo de dato que se utilizará al momento de invocarlas o crear sus objetos. A través de los ejercicios, se aplicarán las plantillas de funciones para intercambiar valores y ordenar arreglos de forma ascendente y descendente. También se implementarán plantillas de clases para representar materias con diferentes tipos de calificaciones y administrar arreglos cuyos elementos pueden ser de distintos tipos de datos.
+</p>
 
 ## Conceptos principales
-
+- **Genericidad:** capacidad de crear funciones y clases que pueden trabajar con diferentes tipos de datos.
+- **Plantillas (templates):** mecanismo de C++ que permite definir código genérico mediante parámetros de tipo.
+- **Plantillas de funciones:** definición de funciones que pueden operar con distintos tipos de datos, como intercambiar valores y ordenar arreglos.
+- **Parámetros de tipo (typename y class):** palabras clave utilizadas para declarar los tipos de datos que recibirán las plantillas.
+- **Plantillas de clases:** definición de clases que permiten utilizar distintos tipos de datos en sus atributos y métodos.
+- **Instanciación de plantillas:** creación de funciones u objetos indicando el tipo de dato con el que trabajarán.
+- **Diferencia entre genericidad y polimorfismo:** distinción entre el uso de plantillas para trabajar con diferentes tipos de datos y el polimorfismo de la programación orientada a objetos.
 
 ## Objetivos
 - Conocer el concepto de Genericidad.
