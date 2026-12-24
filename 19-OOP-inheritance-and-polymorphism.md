@@ -1,7 +1,20 @@
 <h1 align="center">19. POO - Clases Derivadas - Herencia y Polimorfismo en C++</h1>
 
+<p align="justify">En esta unidad se estudian las clases derivadas, la herencia y el polimorfismo en C++, conceptos fundamentales de la programación orientada a objetos que permiten extender las funcionalidades de una clase y establecer relaciones entre diferentes tipos de objetos. Se aprenderá a crear clases derivadas a partir de clases base, reutilizar sus atributos y métodos, y aplicar distintos tipos de herencia para organizar las características y comportamientos de las clases. A través de los ejercicios, se trabajará con herencia simple y múltiple mediante la creación de jerarquías de clases que representan mamíferos, alumnos, deportistas y miembros de un equipo de fútbol. También se abordarán las clases abstractas, las funciones virtuales y la ligadura para implementar el polimorfismo, permitiendo que diferentes objetos respondan de manera distinta a una misma operación.
+</p>
 
-
+## Conceptos principales
+- **Clases derivadas:** creación de clases a partir de otras clases para heredar y ampliar sus atributos y métodos.
+- **Clases base:** definición de clases que proporcionan atributos y métodos a las clases derivadas.
+- **Herencia simple:** mecanismo mediante el cual una clase deriva de una única clase base.
+- **Herencia múltiple:** mecanismo que permite que una clase herede características de dos o más clases base.
+- **Constructores en clases derivadas:** inicialización de los atributos heredados y propios mediante constructores de las clases base y derivadas.
+- **Clases abstractas:** definición de clases que contienen funciones virtuales puras y no pueden instanciarse directamente.
+- **Funciones virtuales:** utilización de virtual para permitir que las clases derivadas redefinan el comportamiento de los métodos heredados.
+- **Funciones virtuales puras:** declaración de métodos mediante = 0 para establecer operaciones que deben implementarse en las clases derivadas.
+- **Ligadura dinámica:** asociación de una llamada a un método con su implementación correspondiente durante la ejecución del programa.
+- **Polimorfismo:** capacidad de diferentes objetos de responder de distintas maneras a una misma llamada de método.
+- **Punteros a la clase base:** utilización de punteros de una clase base para acceder a objetos de sus clases derivadas y aplicar el polimorfismo.
 
 ## Objetivos 
 - Conocer el concepto de clases derivadas.
