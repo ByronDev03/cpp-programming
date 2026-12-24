@@ -1,17 +1,28 @@
 <h1 align="center">18 POO - Clases y Objetos en C++</h1>
 
+<p align="justify">En esta unidad se estudian los fundamentos de la programación orientada a objetos (POO) en C++, mediante el uso de clases y objetos para representar entidades y organizar sus características y funcionalidades. Se aprenderá a definir clases como estructuras que agrupan atributos y métodos, establecer controles de acceso a sus miembros y aplicar el concepto de encapsulación de datos. A través de los ejercicios, se trabajará con la creación de clases para representar fechas, figuras geométricas, posiciones dentro de un tablero, vehículos y atletas. También se utilizarán constructores, métodos para consultar y modificar información, objetos mediante punteros, arreglos de objetos y métodos estáticos para realizar operaciones sobre conjuntos de instancias. Además, se abordará el concepto de tipos abstractos de datos (TAD) y su relación con las clases.
+</p>
 
-
-
-
-
-
+## Conceptos principales
+- **Clases:** definición de estructuras que agrupan atributos y métodos para representar entidades.
+- **Objetos:** instancias de una clase que contienen sus propios atributos y permiten utilizar sus métodos.
+- **Atributos:** variables miembro que representan las características o el estado de un objeto.
+- **Métodos:** funciones miembro que definen las operaciones y funcionalidades de los objetos.
+- **Encapsulación de datos:** agrupación y protección de los atributos y métodos dentro de una clase.
+- **Especificadores de acceso:** utilización de private y public para controlar el acceso a los miembros de una clase.
+- **Constructores:** métodos especiales utilizados para inicializar los atributos al crear objetos.
+- **Sobrecarga de constructores:** definición de varios constructores con diferentes parámetros para permitir distintas formas de inicializar objetos.
+- **Punteros a objetos:** utilización de punteros para crear y acceder a objetos mediante direcciones de memoria.
+- **Asignación dinámica de memoria:** utilización de new y delete para reservar y liberar memoria de objetos y arreglos de objetos.
+- **Arreglos de objetos:** almacenamiento y procesamiento de múltiples objetos pertenecientes a una misma clase.
+- **Métodos estáticos:** funciones miembro que pertenecen a la clase y permiten realizar operaciones sin depender de un objeto específico.
+- **Tipos abstractos de datos (TAD):** representación de datos mediante una estructura que define sus características y operaciones.
 
 ## Objetivos 
 - Entender el concepto de encapsulación de datos a través de las clases.
 - Definir clases como una estructura que encierra atributos y métodos.
 - Especificar tipos abstractos de datos a través de una clases. 
-- Establecer controles de accesp a los miembros de una clase.
+- Establecer controles de acceso a los miembros de una clase.
 - Identificar los métodos de una clase con el comportamiento o funcionalidad de los objetos.
 
 ## Apuntes
