@@ -66,15 +66,21 @@ La estructura `if/else` ejecuta solamente uno de los dos bloques, dependiendo de
 
 Por lo tanto, se considera la complejidad máxima entre ambos bloques:
 
-\[T(n)=\max(O(1),O(1))\]
+$$
+T(n)=\max(O(1),O(1))
+$4
 
 **Paso 3. Simplificar.**
 
-\[T(n)=O(1)\]
+$$
+T(n)=O(1)
+$$
 
 **Resultado final:**
 
-\[\boxed{O(1)}\]
+$$
+\boxed{O(1)}
+$$
 
 **Interpretación:** La función tiene complejidad constante porque realiza una cantidad fija de operaciones, independientemente de los valores recibidos.
 </details>
@@ -111,15 +117,21 @@ Por lo tanto, el cuerpo del ciclo se ejecuta `n` veces.
 
 Cada iteración realiza operaciones de costo constante:
 
-\[T(n)=n\cdot O(1)\]
+$$
+T(n)=n\cdot O(1)
+$$
 
 **Paso 4. Simplificar.**
 
-\[T(n)=O(n)\]
+$$
+T(n)=O(n)
+$$
 
 **Resultado final:**
 
-\[\boxed{O(n)}\]
+$$
+\boxed{O(n)}
+$$
 
 **Interpretación:** La complejidad es lineal porque el tiempo de ejecución aumenta proporcionalmente al número de elementos del arreglo.
 </details>
@@ -178,17 +190,23 @@ Su comportamiento es:
 
 Después de la primera iteración, los valores de `k` siguen una progresión geométrica:
 
-\[k=2,4,8,16,\ldots\]
+$$
+k=2,4,8,16,\ldots
+$$
 
 En cada iteración se duplica el valor anterior.
 
 Para determinar cuántas veces se puede multiplicar por 2 antes de alcanzar `n`, se plantea:
 
-\[2^i \geq n\]
+$$
+2^i \geq n
+$$
 
 Aplicando logaritmos:
 
-\[i\geq \log_2 n\]
+$$
+i\geq \log_2 n
+$$
 
 Por lo tanto, el número de iteraciones es de orden logarítmico.
 
@@ -196,15 +214,21 @@ Por lo tanto, el número de iteraciones es de orden logarítmico.
 
 El cuerpo del ciclo tiene complejidad constante:
 
-\[T(n)=O(\log_2 n)\cdot O(1)\]
+$$
+T(n)=O(\log_2 n)\cdot O(1)
+$$
 
 **Paso 5. Simplificar.**
 
-\[T(n)=O(\log_2 n)\]
+$$
+T(n)=O(\log_2 n)
+$$
 
 **Resultado final:**
 
-\[\boxed{O(\log n)}\]
+$$
+\boxed{O(\log n)}
+$$
 
 **Interpretación:** La función tiene complejidad logarítmica porque el valor de `k` se duplica en cada iteración, haciendo que el número de repeticiones crezca lentamente conforme aumenta `n`.
 
@@ -247,7 +271,9 @@ Por lo tanto, se ejecuta aproximadamente `n` veces.
 
 Su complejidad es:
 
-\[O(n)\]
+$$
+O(n)
+$$
 
 **Paso 3. Determinar las iteraciones del ciclo interno.**
 
@@ -257,7 +283,9 @@ Para cada iteración del ciclo externo, el número de iteraciones internas depen
 
 Su complejidad máxima es:
 
-\[O(n)\]
+$$
+O(n)
+$$
 
 **Paso 4. Analizar las operaciones internas.**
 
@@ -273,21 +301,29 @@ d[i][j] = t;
 
 Estas instrucciones tienen complejidad constante:
 
-\[O(1)\]
+$$
+O(1)
+$$
 
 **Paso 5. Calcular la complejidad total.**
 
 Se multiplican las complejidades de los ciclos anidados y las operaciones internas:
 
-\[T(n)=O(n)\cdot O(n)\cdot O(1)\]
+$$
+T(n)=O(n)\cdot O(n)\cdot O(1)
+$$
 
 **Paso 6. Simplificar.**
 
-\[T(n)=O(n^2)\]
+$$
+T(n)=O(n^2)
+$$
 
 **Resultado final:**
 
-\[\boxed{O(n^2)}\]
+$$
+\boxed{O(n^2)}
+$$
 
 **Interpretación:** La función tiene complejidad cuadrática porque contiene dos ciclos anidados. A medida que aumenta el tamaño de la matriz, el número de operaciones crece aproximadamente con el cuadrado de `n`.
 
