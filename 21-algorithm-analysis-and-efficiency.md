@@ -68,7 +68,7 @@ Por lo tanto, se considera la complejidad máxima entre ambos bloques:
 
 $$
 T(n)=\max(O(1),O(1))
-$4
+$$
 
 **Paso 3. Simplificar.**
 
