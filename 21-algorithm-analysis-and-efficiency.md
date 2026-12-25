@@ -298,5 +298,5 @@ Se multiplican las complejidades de los ciclos anidados y las operaciones intern
 | ---       | ---                | ---                                                 | ---         |
 | 1         | `mayor()`          | O(1) + O(1) = O(1)                                  | Constante   |
 | 2         | `mostrarArreglo()` | O(n) * O(1) = O(n)                                  | Lineal      |
-| 3         | `suma()`           | O(1) + \(O(\log_{2} n)\) * O(1) = \(O(\log_{2} n)\) | Logarítmica |
+| 3         | `suma()`           | O(1) + $O(\log_{2} n)$ * O(1) = $O(\log_{2} n)$     | Logarítmica |
 | 4         | `traspuesta()`     | O(n) * O(n) * O(1) = O(n²)                          | Cuadrática  |
